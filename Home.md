@@ -18,6 +18,7 @@
 - [Нефункциональные требования](Non-functional-requirements)
 - [Архитектура HLD (Architecture)](Architecture)
 - [Декомпозиция работ (WBS)](WBS)
+- [Estimation](Estimaion)
 
 ## Состав команды
 - **Менеджер проекта:** Шнакенберг Вероника

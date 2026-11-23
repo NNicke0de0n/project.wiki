@@ -19,6 +19,7 @@
 - [Архитектура HLD (Architecture)](Architecture)
 - [Декомпозиция работ (WBS)](WBS)
 - [Estimation](Estimation)
+- [Budget](Budget)
 
 ## Состав команды
 - **Менеджер проекта:** Шнакенберг Вероника
